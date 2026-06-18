@@ -1,6 +1,5 @@
 """
 Production settings for Resume Generator Django application
-Optimized for Heroku deployment
 """
 
 import os
@@ -16,19 +15,34 @@ SECRET_KEY = os.environ.get('SECRET_KEY')
 if not SECRET_KEY:
     raise ValueError("SECRET_KEY environment variable must be set in production")
 
-# Allowed hosts — environment variable only, no hardcoded domains
 ALLOWED_HOSTS = [h.strip() for h in os.environ.get('ALLOWED_HOSTS', '').split(',') if h.strip()]
 
-# Database configuration for production (PostgreSQL on Heroku)
-DATABASES = {
-    'default': dj_database_url.config(
-        conn_max_age=600,
-        conn_health_checks=True,
-    )
-}
+CSRF_TRUSTED_ORIGINS = [
+    o.strip() for o in os.environ.get('CSRF_TRUSTED_ORIGINS', '').split(',') if o.strip()
+]
 
-if not os.environ.get('DATABASE_URL'):
-    raise ValueError("DATABASE_URL environment variable must be set in production")
+if os.environ.get('DATABASE_URL'):
+    DATABASES = {
+        'default': dj_database_url.config(
+            conn_max_age=600,
+            conn_health_checks=True,
+        )
+    }
+elif os.environ.get('SQL_HOST'):
+    DATABASES = {
+        'default': {
+            'ENGINE': os.environ.get('SQL_ENGINE', 'django.db.backends.postgresql'),
+            'NAME': os.environ.get('SQL_DATABASE', 'resume_generator'),
+            'USER': os.environ.get('SQL_USER', 'resume_generator'),
+            'PASSWORD': os.environ.get('SQL_PASSWORD', ''),
+            'HOST': os.environ.get('SQL_HOST', 'localhost'),
+            'PORT': os.environ.get('SQL_PORT', '5432'),
+            'CONN_MAX_AGE': 600,
+            'CONN_HEALTH_CHECKS': True,
+        }
+    }
+else:
+    raise ValueError("DATABASE_URL or SQL_HOST must be set in production")
 
 # Static files configuration for production
 STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles')
