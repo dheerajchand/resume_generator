@@ -163,6 +163,9 @@ CORS_ALLOW_CREDENTIALS = True
 
 # Email settings (for development)
 EMAIL_BACKEND = 'django.core.mail.backends.console.EmailBackend'
+DEFAULT_FROM_EMAIL = 'dheeraj@dheerajchand.com'
+
+LOGIN_URL = '/admin/login/'
 
 # Grappelli Configuration
 GRAPPELLI_ADMIN_TITLE = 'Resume Generator Admin'

@@ -22,6 +22,7 @@ from django.urls import include, path
 urlpatterns = [
     path('grappelli/', include('grappelli.urls')),  # Must be before admin
     path('admin/', admin.site.urls),
+    path('accounts/', include('django.contrib.auth.urls')),
     path('', include('resumes.urls')),
     path('docs/', include('documentation.urls')),
 ]
