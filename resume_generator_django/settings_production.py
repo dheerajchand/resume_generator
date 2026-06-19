@@ -8,7 +8,6 @@ import dj_database_url
 
 from .settings import *
 
-# Production security settings
 DEBUG = False
 SECRET_KEY = os.environ.get('SECRET_KEY')
 
@@ -56,8 +55,7 @@ SECURE_BROWSER_XSS_FILTER = True
 SECURE_CONTENT_TYPE_NOSNIFF = True
 X_FRAME_OPTIONS = 'DENY'
 
-# Railway/Heroku terminate SSL at the proxy and forward HTTP.
-# Trust the X-Forwarded-Proto header so Django knows the request was HTTPS.
+# Reverse proxy (Traefik/Railway/Heroku) terminates SSL and forwards HTTP.
 SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')
 SECURE_SSL_REDIRECT = True
 SESSION_COOKIE_SECURE = True
