@@ -16,7 +16,7 @@
         "show_technical_details": true
       },
       "competencies": {
-        "include_categories": ["programming_expertise", "geospatial_stack", "machine_learning_ai", "data_engineering", "cloud_devops"],
+        "include_categories": ["programming_expertise", "geospatial_stack", "machine_learning_ai", "data_engineering", "cloud_devops", "spoken_languages"],
         "detail_level": "comprehensive"
       }
     },
@@ -36,7 +36,7 @@
         "show_technical_details": true
       },
       "competencies": {
-        "include_categories": ["data_engineering", "programming_expertise", "cloud_devops"],
+        "include_categories": ["data_engineering", "programming_expertise", "cloud_devops", "spoken_languages"],
         "detail_level": "focused"
       }
     },
@@ -56,7 +56,7 @@
         "show_technical_details": true
       },
       "competencies": {
-        "include_categories": ["programming_expertise", "cloud_devops", "data_engineering"],
+        "include_categories": ["programming_expertise", "cloud_devops", "data_engineering", "spoken_languages"],
         "detail_level": "focused"
       }
     },
@@ -76,7 +76,7 @@
         "show_technical_details": true
       },
       "competencies": {
-        "include_categories": ["geospatial_stack", "programming_expertise", "machine_learning_ai"],
+        "include_categories": ["geospatial_stack", "programming_expertise", "machine_learning_ai", "spoken_languages"],
         "detail_level": "focused"
       }
     },
@@ -96,7 +96,7 @@
         "show_technical_details": false
       },
       "competencies": {
-        "include_categories": ["programming_expertise", "data_engineering", "machine_learning_ai"],
+        "include_categories": ["programming_expertise", "data_engineering", "machine_learning_ai", "spoken_languages"],
         "detail_level": "business_focused"
       }
     },
@@ -116,7 +116,7 @@
         "show_technical_details": false
       },
       "competencies": {
-        "include_categories": ["programming_expertise", "machine_learning_ai", "data_engineering"],
+        "include_categories": ["programming_expertise", "machine_learning_ai", "data_engineering", "spoken_languages"],
         "detail_level": "business_focused"
       }
     },
@@ -136,7 +136,7 @@
         "show_technical_details": true
       },
       "competencies": {
-        "include_categories": ["programming_expertise", "machine_learning_ai", "data_engineering", "geospatial_stack"],
+        "include_categories": ["programming_expertise", "machine_learning_ai", "data_engineering", "geospatial_stack", "spoken_languages"],
         "detail_level": "focused"
       }
     },
@@ -156,7 +156,7 @@
         "show_technical_details": true
       },
       "competencies": {
-        "include_categories": ["programming_expertise", "machine_learning_ai", "data_engineering"],
+        "include_categories": ["programming_expertise", "machine_learning_ai", "data_engineering", "spoken_languages"],
         "detail_level": "focused"
       }
     }

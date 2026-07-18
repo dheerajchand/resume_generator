@@ -573,7 +573,7 @@
       "data_engineering": {
         "processing": "Databricks, Apache Spark, PySpark, Apache Sedona, Dask, distributed computing",
         "pipelines": "Airflow, dbt, ETL design, data quality monitoring, automated testing",
-        "storage": "Snowflake, data warehousing, data lakes, columnar storage (Parquet), data modeling",
+        "storage": "Snowflake, BigQuery, data warehousing, data lakes, columnar storage (Parquet), data modeling",
         "streaming": "Kafka, Redis, real-time processing, event-driven architecture"
       },
       "cloud_devops": {
@@ -581,6 +581,15 @@
         "containerization": "Docker, Kubernetes, container orchestration, microservices",
         "monitoring": "CloudWatch, Prometheus, Grafana, application performance monitoring",
         "cicd": "Jenkins, GitHub Actions, automated testing, deployment pipelines"
+      },
+      "spoken_languages": {
+        "english": "Native",
+        "hindi": "Conversational",
+        "panjabi": "Conversational",
+        "german": "Conversational",
+        "sanskrit": "Academic",
+        "greek": "Academic",
+        "latin": "Academic"
       }
     }
   }

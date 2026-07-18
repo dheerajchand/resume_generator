@@ -173,6 +173,7 @@ class Command(BaseCommand):
                 "machine_learning_ai": "Machine Learning & AI",
                 "data_engineering": "Data Infrastructure",
                 "cloud_devops": "Cloud & DevOps",
+                "spoken_languages": "Languages",
             }.get(cat_key, cat_key.replace("_", " ").title())
 
             category, _ = SkillCategory.objects.update_or_create(
