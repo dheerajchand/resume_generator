@@ -1,0 +1,18 @@
+{% extends "admin/login.html" %}
+{% load socialaccount %}
+
+{% block content %}
+{{ block.super }}
+{% if google_login_enabled %}
+    <div class="g-d-c g-d-10 g-centered">
+        <form method="post" action="{% provider_login_url 'google' next=next %}">
+            {% csrf_token %}
+            <div class="grp-module grp-submit-row">
+                <ul>
+                    <li><input type="submit" class="grp-button" value="Sign in with Google" /></li>
+                </ul>
+            </div>
+        </form>
+    </div>
+{% endif %}
+{% endblock %}
